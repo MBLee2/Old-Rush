@@ -1,0 +1,736 @@
+fileFormatVersion: 2
+guid: 3c5900eb65711a14fbbdd09fcf7d0d1c
+ModelImporter:
+  serializedVersion: 24200
+  internalIDToNameTable: []
+  externalObjects: {}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 3
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    generateMeshLods: 0
+    meshLodGenerationFlags: 0
+    maximumMeshLod: -1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human:
+    - boneName: QuickRigCharacter3_Hips
+      humanName: Hips
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: QuickRigCharacter3_LeftUpLeg
+      humanName: LeftUpperLeg
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: QuickRigCharacter3_RightUpLeg
+      humanName: RightUpperLeg
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: QuickRigCharacter3_LeftLeg
+      humanName: LeftLowerLeg
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: QuickRigCharacter3_RightLeg
+      humanName: RightLowerLeg
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: QuickRigCharacter3_LeftFoot
+      humanName: LeftFoot
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: QuickRigCharacter3_RightFoot
+      humanName: RightFoot
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: QuickRigCharacter3_Spine
+      humanName: Spine
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: QuickRigCharacter3_Spine1
+      humanName: Chest
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: QuickRigCharacter3_Neck
+      humanName: Neck
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: QuickRigCharacter3_Head
+      humanName: Head
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: QuickRigCharacter3_LeftShoulder
+      humanName: LeftShoulder
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: QuickRigCharacter3_RightShoulder
+      humanName: RightShoulder
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: QuickRigCharacter3_LeftArm
+      humanName: LeftUpperArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: QuickRigCharacter3_RightArm
+      humanName: RightUpperArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: QuickRigCharacter3_LeftForeArm
+      humanName: LeftLowerArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: QuickRigCharacter3_RightForeArm
+      humanName: RightLowerArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: QuickRigCharacter3_LeftHand
+      humanName: LeftHand
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: QuickRigCharacter3_RightHand
+      humanName: RightHand
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: QuickRigCharacter3_LeftToeBase
+      humanName: LeftToes
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: QuickRigCharacter3_RightToeBase
+      humanName: RightToes
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: QuickRigCharacter3_Spine2
+      humanName: UpperChest
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    skeleton:
+    - name: AideNOTFinal(Clone)
+      parentName: 
+      position: {x: 0, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: pCylinder3
+      parentName: AideNOTFinal(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: QuickRigCharacter3_Guides
+      parentName: AideNOTFinal(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Head
+      parentName: QuickRigCharacter3_Guides
+      position: {x: 0.00008235432, y: 0.0485736, z: -0.00027118222}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Hips
+      parentName: QuickRigCharacter3_Guides
+      position: {x: 0.00009454608, y: 0.02814176, z: -0.0010012102}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: LeftArm
+      parentName: QuickRigCharacter3_Guides
+      position: {x: -0.006262528, y: 0.041627586, z: -0.0014357995}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: LeftFoot
+      parentName: QuickRigCharacter3_Guides
+      position: {x: -0.0016871515, y: 0.003140592, z: -0.0010002813}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: LeftForeArm
+      parentName: QuickRigCharacter3_Guides
+      position: {x: -0.013317829, y: 0.038368486, z: -0.0022015122}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: LeftHand
+      parentName: QuickRigCharacter3_Guides
+      position: {x: -0.022560272, y: 0.03415158, z: -0.0020994374}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: LeftLeg
+      parentName: QuickRigCharacter3_Guides
+      position: {x: -0.0021855878, y: 0.016250942, z: -0.0007299006}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: LeftShoulder
+      parentName: QuickRigCharacter3_Guides
+      position: {x: -0.002755081, y: 0.042778082, z: -0.0014357995}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: LeftToeBase
+      parentName: QuickRigCharacter3_Guides
+      position: {x: -0.0019255312, y: 0.0007330085, z: 0.0022174758}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: LeftUpLeg
+      parentName: QuickRigCharacter3_Guides
+      position: {x: -0.002911541, y: 0.02776991, z: -0.0010260474}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Neck
+      parentName: QuickRigCharacter3_Guides
+      position: {x: 0.00009454608, y: 0.043846183, z: -0.0013595565}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Reference
+      parentName: QuickRigCharacter3_Guides
+      position: {x: 0.00009454608, y: -0.000055599212, z: -0.00017613471}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: RightArm
+      parentName: QuickRigCharacter3_Guides
+      position: {x: 0.00645162, y: 0.041627586, z: -0.0014357995}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: RightFoot
+      parentName: QuickRigCharacter3_Guides
+      position: {x: 0.0018762436, y: 0.003140592, z: -0.0010002813}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: RightForeArm
+      parentName: QuickRigCharacter3_Guides
+      position: {x: 0.013506921, y: 0.038368486, z: -0.0022015122}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: RightHand
+      parentName: QuickRigCharacter3_Guides
+      position: {x: 0.022749364, y: 0.03415158, z: -0.0015018408}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: RightLeg
+      parentName: QuickRigCharacter3_Guides
+      position: {x: 0.00237468, y: 0.016250942, z: -0.0007299006}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: RightShoulder
+      parentName: QuickRigCharacter3_Guides
+      position: {x: 0.002944173, y: 0.042778082, z: -0.0014357995}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: RightToeBase
+      parentName: QuickRigCharacter3_Guides
+      position: {x: 0.0021146233, y: 0.0007330085, z: 0.0022174758}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: RightUpLeg
+      parentName: QuickRigCharacter3_Guides
+      position: {x: 0.003100633, y: 0.02776991, z: -0.0010260474}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Spine
+      parentName: QuickRigCharacter3_Guides
+      position: {x: 0.00009454608, y: 0.032748543, z: -0.0010175409}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Spine1
+      parentName: QuickRigCharacter3_Guides
+      position: {x: 0.00009454608, y: 0.036505852, z: -0.0011179859}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Spine2
+      parentName: QuickRigCharacter3_Guides
+      position: {x: 0.00009454608, y: 0.03995636, z: -0.0012184309}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: QuickRigCharacter3_Reference
+      parentName: AideNOTFinal(Clone)
+      position: {x: 0.00009454608, y: -0.000055599212, z: -0.00017613471}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: QuickRigCharacter3_Hips
+      parentName: QuickRigCharacter3_Reference
+      position: {x: -0.000000041080057, y: 0.02827544, z: -0.0005547735}
+      rotation: {x: 0.499113, y: -0.5008855, z: -0.499113, w: 0.5008855}
+      scale: {x: 0.9999999, y: 0.9999998, z: 0.99999976}
+    - name: QuickRigCharacter3_LeftUpLeg
+      parentName: QuickRigCharacter3_Hips
+      position: {x: 0.00037175804, y: -0.00002615526, z: 0.0030060872}
+      rotation: {x: 0.024846029, y: 0.0016394553, z: 0.99960846, w: -0.012761263}
+      scale: {x: 0.9999998, y: 1, z: 0.9999999}
+    - name: QuickRigCharacter3_LeftLeg
+      parentName: QuickRigCharacter3_LeftUpLeg
+      position: {x: -0.011545621, y: -0.000000094130066, z: -0.00000004716843}
+      rotation: {x: 0.015778614, y: -0.00038705242, z: 0.0262353, w: -0.9995312}
+      scale: {x: 1.0000001, y: 1, z: 1.0000001}
+    - name: QuickRigCharacter3_LeftFoot
+      parentName: QuickRigCharacter3_LeftLeg
+      position: {x: -0.013122612, y: -0.00000009166674, z: -0.000000003274039}
+      rotation: {x: 0.009445202, y: 0.042300243, z: 0.45880866, w: 0.88747734}
+      scale: {x: 1.0000005, y: 1.0000005, z: 1.0000002}
+    - name: QuickRigCharacter3_LeftToeBase
+      parentName: QuickRigCharacter3_LeftFoot
+      position: {x: -0.0040258197, y: -0.0000000014346733, z: 0.0000000023923596}
+      rotation: {x: 9.313226e-10, y: -0, z: -0.00000006402843, w: 1}
+      scale: {x: 1.0000001, y: 1.0000004, z: 1.0000004}
+    - name: QuickRigCharacter3_RightUpLeg
+      parentName: QuickRigCharacter3_Hips
+      position: {x: 0.00037176072, y: -0.000026154477, z: -0.0030060858}
+      rotation: {x: -0.0016424207, y: 0.024849307, z: -0.012744231, w: -0.99960864}
+      scale: {x: 0.99999964, y: 1, z: 0.9999999}
+    - name: QuickRigCharacter3_RightLeg
+      parentName: QuickRigCharacter3_RightUpLeg
+      position: {x: 0.011545604, y: 0.00000153769, z: -0.000000011565476}
+      rotation: {x: -0.015764536, y: 0.00039228797, z: -0.026213767, w: 0.99953204}
+      scale: {x: 1.0000001, y: 0.99999994, z: 1.0000002}
+    - name: QuickRigCharacter3_RightFoot
+      parentName: QuickRigCharacter3_RightLeg
+      position: {x: 0.013122608, y: -0.00000006593372, z: -0.0000000026339013}
+      rotation: {x: -0.0094287405, y: -0.042305607, z: -0.45880535, w: -0.887479}
+      scale: {x: 1.0000001, y: 1.0000004, z: 1.0000001}
+    - name: QuickRigCharacter3_RightToeBase
+      parentName: QuickRigCharacter3_RightFoot
+      position: {x: 0.004025821, y: 0.0000000011920919, z: -2.5738345e-10}
+      rotation: {x: 0.000025444659, y: -0.000000026077027, z: -0.00000009444191, w: 1}
+      scale: {x: 0.99999976, y: 0.9999999, z: 1}
+    - name: QuickRigCharacter3_Spine
+      parentName: QuickRigCharacter3_Hips
+      position: {x: -0.004606811, y: -0.000000009834881, z: -0.0000000016111881}
+      rotation: {x: -0, y: -0, z: 0.011590719, w: 0.9999329}
+      scale: {x: 1, y: 0.99999994, z: 0.9999999}
+    - name: QuickRigCharacter3_Spine1
+      parentName: QuickRigCharacter3_Spine
+      position: {x: -0.003758654, y: -0.0000000018294177, z: 0.0000000012205208}
+      rotation: {x: 0.000000029454888, y: -0.00000003014575, z: 0.0011875312, w: 0.99999934}
+      scale: {x: 1.0000001, y: 1.0000004, z: 1.0000001}
+    - name: QuickRigCharacter3_Spine2
+      parentName: QuickRigCharacter3_Spine1
+      position: {x: -0.0034519713, y: -2.924202e-10, z: 0.0000000011153392}
+      rotation: {x: -0.000000058729853, y: 0.000000060466576, z: 0.003581481, w: 0.99999356}
+      scale: {x: 1.0000005, y: 1.0000007, z: 1.0000006}
+    - name: QuickRigCharacter3_LeftShoulder
+      parentName: QuickRigCharacter3_Spine2
+      position: {x: -0.0028277442, y: -0.000114918555, z: 0.0028496268}
+      rotation: {x: -0.4043756, y: 0.58006924, z: 0.5650264, w: 0.42514142}
+      scale: {x: 1, y: 1, z: 1.0000001}
+    - name: QuickRigCharacter3_LeftArm
+      parentName: QuickRigCharacter3_LeftShoulder
+      position: {x: -0.003691316, y: -0.0000000032406617, z: 7.2561546e-10}
+      rotation: {x: 0.70512867, y: -0.09522239, z: -0.083634086, w: 0.69766146}
+      scale: {x: 1.0000002, y: 1, z: 1.0000005}
+    - name: QuickRigCharacter3_LeftForeArm
+      parentName: QuickRigCharacter3_LeftArm
+      position: {x: -0.0078093074, y: -0.00000007615086, z: -0.00000045339058}
+      rotation: {x: -0.00053140515, y: -0.008879012, z: -0.040889136, w: 0.99912417}
+      scale: {x: 1.0000006, y: 1, z: 1}
+    - name: QuickRigCharacter3_LeftHand
+      parentName: QuickRigCharacter3_LeftForeArm
+      position: {x: -0.010159498, y: 0.00000006033797, z: 0.00000021701241}
+      rotation: {x: 0.00000017469573, y: 0.0000000059371805, z: 0.00003270984, w: 1}
+      scale: {x: 1, y: 1.0000002, z: 0.9999998}
+    - name: QuickRigCharacter3_RightShoulder
+      parentName: QuickRigCharacter3_Spine2
+      position: {x: -0.0028277475, y: -0.00011491973, z: -0.002849627}
+      rotation: {x: 0.5800693, y: 0.40437567, z: -0.4251414, w: 0.5650263}
+      scale: {x: 0.99999934, y: 1.0000004, z: 1.0000002}
+    - name: QuickRigCharacter3_RightArm
+      parentName: QuickRigCharacter3_RightShoulder
+      position: {x: 0.0036913157, y: 0.0000000027929132, z: -0.0000000010278661}
+      rotation: {x: -0.70671934, y: 0.095438704, z: 0.08339584, w: -0.69604915}
+      scale: {x: 1.0000011, y: 1.0000002, z: 0.9999996}
+    - name: QuickRigCharacter3_RightForeArm
+      parentName: QuickRigCharacter3_RightArm
+      position: {x: 0.0078093135, y: -0.00000047456206, z: 0.0000003314239}
+      rotation: {x: -0.0014417465, y: -0.016568126, z: -0.043464955, w: 0.99891657}
+      scale: {x: 1.0000007, y: 0.9999997, z: 1}
+    - name: QuickRigCharacter3_RightHand
+      parentName: QuickRigCharacter3_RightForeArm
+      position: {x: 0.010183048, y: 0.000000042952575, z: -0.0000000011260951}
+      rotation: {x: -0.0000000056788836, y: 0.00000002275919, z: 0.000031298277, w: 1}
+      scale: {x: 1.0000002, y: 1.0000002, z: 1}
+    - name: QuickRigCharacter3_Neck
+      parentName: QuickRigCharacter3_Spine2
+      position: {x: -0.0038923584, y: -0.000000014233773, z: 3.5559256e-10}
+      rotation: {x: 0.00016446892, y: 0.0012457058, z: -0.13089825, w: 0.99139506}
+      scale: {x: 1.0000002, y: 1.0000004, z: 1.0000004}
+    - name: QuickRigCharacter3_Head
+      parentName: QuickRigCharacter3_Neck
+      position: {x: -0.0048510474, y: -0.00000000960199, z: 0.000000002885504}
+      rotation: {x: 0.000000009604261, y: 0.000000046100457, z: 0.00000006333367, w: 1}
+      scale: {x: 1.0000001, y: 0.9999998, z: 0.99999994}
+    - name: QuickRigCharacter3_Ctrl_Reference
+      parentName: AideNOTFinal(Clone)
+      position: {x: 0.00009454608, y: -0.000055599212, z: -0.00017613471}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: QuickRigCharacter3_Ctrl_HipsEffector
+      parentName: QuickRigCharacter3_Ctrl_Reference
+      position: {x: 0.00005433023, y: 0.02331842, z: -0.0017231327}
+      rotation: {x: 0.34737378, y: -0.0067419857, z: 0.010955818, w: 0.9376385}
+      scale: {x: 1, y: 1, z: 1}
+    - name: QuickRigCharacter3_Ctrl_LeftAnkleEffector
+      parentName: QuickRigCharacter3_Ctrl_Reference
+      position: {x: -0.0017826888, y: 0.009647883, z: -0.00333077}
+      rotation: {x: 0.00069794053, y: -0.023735153, z: -0.01770832, w: 0.9995612}
+      scale: {x: 1, y: 1, z: 1}
+    - name: QuickRigCharacter3_Ctrl_RightAnkleEffector
+      parentName: QuickRigCharacter3_Ctrl_Reference
+      position: {x: 0.0017818485, y: 0.008847321, z: -0.015929481}
+      rotation: {x: 0.51931083, y: 0.029355898, z: 0.0038205702, w: 0.8540726}
+      scale: {x: 1, y: 1, z: 1}
+    - name: QuickRigCharacter3_Ctrl_LeftWristEffector
+      parentName: QuickRigCharacter3_Ctrl_Reference
+      position: {x: -0.0072076516, y: 0.023103759, z: -0.0021310782}
+      rotation: {x: 0.7043718, y: 0.6900974, z: 0.08041489, w: 0.14546317}
+      scale: {x: 1, y: 1, z: 1}
+    - name: QuickRigCharacter3_Ctrl_RightWristEffector
+      parentName: QuickRigCharacter3_Ctrl_Reference
+      position: {x: 0.007674265, y: 0.027578894, z: 0.012505299}
+      rotation: {x: -0.36346775, y: -0.5833441, z: -0.45284995, w: 0.56791526}
+      scale: {x: 1, y: 1, z: 1}
+    - name: QuickRigCharacter3_Ctrl_LeftKneeEffector
+      parentName: QuickRigCharacter3_Ctrl_Reference
+      position: {x: -0.0028152764, y: 0.016684286, z: 0.0076976214}
+      rotation: {x: 0.48025575, y: -0.017318895, z: 0.035408292, w: 0.8762424}
+      scale: {x: 1, y: 1, z: 1}
+    - name: QuickRigCharacter3_Ctrl_RightKneeEffector
+      parentName: QuickRigCharacter3_Ctrl_Reference
+      position: {x: 0.0023692271, y: 0.011942954, z: -0.0031907733}
+      rotation: {x: 0.61792314, y: 0.017308088, z: -0.014868532, w: 0.7859074}
+      scale: {x: 1, y: 1, z: 1}
+    - name: QuickRigCharacter3_Ctrl_LeftElbowEffector
+      parentName: QuickRigCharacter3_Ctrl_Reference
+      position: {x: -0.007553114, y: 0.033218235, z: -0.0012403941}
+      rotation: {x: 0.70363593, y: 0.6900393, z: 0.08278961, w: 0.14794648}
+      scale: {x: 1, y: 1, z: 1}
+    - name: QuickRigCharacter3_Ctrl_RightElbowEffector
+      parentName: QuickRigCharacter3_Ctrl_Reference
+      position: {x: 0.008599085, y: 0.028495735, z: 0.002405868}
+      rotation: {x: -0.36344475, y: -0.5834983, z: -0.45270324, w: 0.56788856}
+      scale: {x: 1, y: 1, z: 1}
+    - name: QuickRigCharacter3_Ctrl_ChestOriginEffector
+      parentName: QuickRigCharacter3_Ctrl_Reference
+      position: {x: -0.000071319024, y: 0.027088799, z: 0.0015257503}
+      rotation: {x: 0.34737453, y: -0.006741881, z: 0.010955531, w: 0.9376383}
+      scale: {x: 1, y: 1, z: 1}
+    - name: QuickRigCharacter3_Ctrl_ChestEndEffector
+      parentName: QuickRigCharacter3_Ctrl_Reference
+      position: {x: -0.0003197442, y: 0.03521908, z: 0.00732844}
+      rotation: {x: 0.2662882, y: -0.021126542, z: 0.008047458, w: 0.9636283}
+      scale: {x: 1, y: 1, z: 1}
+    - name: QuickRigCharacter3_Ctrl_LeftFootEffector
+      parentName: QuickRigCharacter3_Ctrl_Reference
+      position: {x: -0.002021021, y: 0.0072400263, z: -0.000113218426}
+      rotation: {x: 0.0006979374, y: -0.02373533, z: -0.017708322, w: 0.9995612}
+      scale: {x: 1, y: 1, z: 1}
+    - name: QuickRigCharacter3_Ctrl_RightFootEffector
+      parentName: QuickRigCharacter3_Ctrl_Reference
+      position: {x: 0.0018990212, y: 0.0048769563, z: -0.016584994}
+      rotation: {x: 0.51931083, y: 0.029355528, z: 0.0038202608, w: 0.8540726}
+      scale: {x: 1, y: 1, z: 1}
+    - name: QuickRigCharacter3_Ctrl_LeftShoulderEffector
+      parentName: QuickRigCharacter3_Ctrl_Reference
+      position: {x: -0.006639531, y: 0.034204878, z: 0.0064522764}
+      rotation: {x: 0.5904419, y: -0.33721614, z: 0.57252383, w: 0.45812675}
+      scale: {x: 1, y: 1, z: 1}
+    - name: QuickRigCharacter3_Ctrl_RightShoulderEffector
+      parentName: QuickRigCharacter3_Ctrl_Reference
+      position: {x: 0.0060616275, y: 0.034259014, z: 0.0070244404}
+      rotation: {x: 0.22606625, y: 0.22311306, z: -0.53645086, w: 0.7818792}
+      scale: {x: 1, y: 1, z: 1}
+    - name: QuickRigCharacter3_Ctrl_HeadEffector
+      parentName: QuickRigCharacter3_Ctrl_Reference
+      position: {x: -0.000439949, y: 0.04077157, z: 0.009233073}
+      rotation: {x: -0.010131526, y: -0.026536556, z: 0.0012044522, w: 0.99959576}
+      scale: {x: 1, y: 1, z: 1}
+    - name: QuickRigCharacter3_Ctrl_LeftHipEffector
+      parentName: QuickRigCharacter3_Ctrl_Reference
+      position: {x: -0.0029507582, y: 0.02327074, z: -0.0017840198}
+      rotation: {x: -0.46296015, y: -0.037368897, z: 0.026171073, w: 0.88520426}
+      scale: {x: 1, y: 1, z: 1}
+    - name: QuickRigCharacter3_Ctrl_RightHipEffector
+      parentName: QuickRigCharacter3_Ctrl_Reference
+      position: {x: 0.0030594186, y: 0.023366101, z: -0.0016622458}
+      rotation: {x: 0.06680991, y: 0.014476554, z: -0.02899909, w: 0.9972392}
+      scale: {x: 1, y: 1, z: 1}
+    - name: QuickRigCharacter3_Ctrl_Hips
+      parentName: QuickRigCharacter3_Ctrl_Reference
+      position: {x: 0.00004482313, y: 0.023584256, z: -0.001462116}
+      rotation: {x: 0.34737378, y: -0.0067419857, z: 0.010955818, w: 0.9376385}
+      scale: {x: 1, y: 1, z: 1}
+    - name: QuickRigCharacter3_Ctrl_LeftUpLeg
+      parentName: QuickRigCharacter3_Ctrl_Hips
+      position: {x: -0.0030060874, y: -0.0003718496, z: -0.000024837262}
+      rotation: {x: -0.74181896, y: -0.014907231, z: 0.030943118, w: 0.66972005}
+      scale: {x: 1, y: 1, z: 1}
+    - name: QuickRigCharacter3_Ctrl_LeftLeg
+      parentName: QuickRigCharacter3_Ctrl_LeftUpLeg
+      position: {x: -0, y: -0.011545622, z: 0}
+      rotation: {x: 0.8316597, y: -0.011547984, z: -0.017553223, w: 0.554888}
+      scale: {x: 1, y: 1, z: 1}
+    - name: QuickRigCharacter3_Ctrl_LeftFoot
+      parentName: QuickRigCharacter3_Ctrl_LeftLeg
+      position: {x: -0, y: -0.013122611, z: -1.3877787e-19}
+      rotation: {x: -0.48058054, y: -0.012015687, z: -0.03952268, w: 0.87597716}
+      scale: {x: 1, y: 1, z: 1}
+    - name: QuickRigCharacter3_Ctrl_LeftToeBase
+      parentName: QuickRigCharacter3_Ctrl_LeftFoot
+      position: {x: -0.000000002086163, y: -0.0024075839, z: 0.0032265757}
+      rotation: {x: 2.1828515e-23, y: -0.00000017824335, z: -1.2246469e-16, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: QuickRigCharacter3_Ctrl_RightUpLeg
+      parentName: QuickRigCharacter3_Ctrl_Hips
+      position: {x: 0.0030060874, y: -0.0003718496, z: -0.000024837262}
+      rotation: {x: -0.2838081, y: 0.009491664, z: -0.04359544, w: 0.9578425}
+      scale: {x: 1, y: 1, z: 1}
+    - name: QuickRigCharacter3_Ctrl_RightLeg
+      parentName: QuickRigCharacter3_Ctrl_RightUpLeg
+      position: {x: 5.960466e-10, y: -0.011545622, z: 0.00000011295083}
+      rotation: {x: 0.5634241, y: 0.022808917, z: 0.015752163, w: 0.8257027}
+      scale: {x: 1, y: 1, z: 1}
+    - name: QuickRigCharacter3_Ctrl_RightFoot
+      parentName: QuickRigCharacter3_Ctrl_RightLeg
+      position: {x: -2.980233e-10, y: -0.013122611, z: 0}
+      rotation: {x: -0.1201236, y: 0.018370861, z: 0.0065500066, w: 0.99256736}
+      scale: {x: 1, y: 1, z: 1}
+    - name: QuickRigCharacter3_Ctrl_RightToeBase
+      parentName: QuickRigCharacter3_Ctrl_RightFoot
+      position: {x: 0.00000027030714, y: -0.0024075839, z: 0.0032265757}
+      rotation: {x: 3.4990135e-14, y: -0.00000047505088, z: -0.000000073655556, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: QuickRigCharacter3_Ctrl_Spine
+      parentName: QuickRigCharacter3_Ctrl_Hips
+      position: {x: -0, y: 0.004606782, z: -0.000016330707}
+      rotation: {x: 0.00000073549455, y: -2.2710895e-13, z: -0.00000030910286, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: QuickRigCharacter3_Ctrl_Spine1
+      parentName: QuickRigCharacter3_Ctrl_Spine
+      position: {x: -0, y: 0.0037573108, z: -0.00010044503}
+      rotation: {x: -0.0000019459856, y: -2.3706022e-17, z: 2.8504343e-17, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: QuickRigCharacter3_Ctrl_Spine2
+      parentName: QuickRigCharacter3_Ctrl_Spine1
+      position: {x: -0, y: 0.0034505113, z: -0.00010044503}
+      rotation: {x: -0.08523316, y: -0.013434237, z: 0.0025320577, w: 0.99626726}
+      scale: {x: 1, y: 1, z: 1}
+    - name: QuickRigCharacter3_Ctrl_LeftShoulder
+      parentName: QuickRigCharacter3_Ctrl_Spine2
+      position: {x: -0.0028496278, y: 0.0028217202, z: -0.00021736872}
+      rotation: {x: 0.000002326868, y: -0.0000069260273, z: -0.0000036709528, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: QuickRigCharacter3_Ctrl_LeftArm
+      parentName: QuickRigCharacter3_Ctrl_LeftShoulder
+      position: {x: -0.0035074474, y: -0.0011504939, z: 0}
+      rotation: {x: 0.45635802, y: -0.16756025, z: 0.6253356, w: 0.6104231}
+      scale: {x: 1, y: 1, z: 1}
+    - name: QuickRigCharacter3_Ctrl_LeftForeArm
+      parentName: QuickRigCharacter3_Ctrl_LeftArm
+      position: {x: -0.007809314, y: 0.000000004768373, z: -2.7755575e-19}
+      rotation: {x: -0.2927817, y: 0.6277694, z: 0.04256237, w: 0.71998125}
+      scale: {x: 1, y: 1, z: 1}
+    - name: QuickRigCharacter3_Ctrl_LeftHand
+      parentName: QuickRigCharacter3_Ctrl_LeftForeArm
+      position: {x: -0.010159503, y: -8.881784e-18, z: 0}
+      rotation: {x: 0.0034996858, y: -0.000009678945, z: 0.00032118897, w: 0.99999386}
+      scale: {x: 1, y: 1, z: 1}
+    - name: QuickRigCharacter3_Ctrl_RightShoulder
+      parentName: QuickRigCharacter3_Ctrl_Spine2
+      position: {x: 0.0028496278, y: 0.0028217202, z: -0.00021736872}
+      rotation: {x: 0.0000016782333, y: 0.0000071275745, z: 0.0000036609792, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: QuickRigCharacter3_Ctrl_RightArm
+      parentName: QuickRigCharacter3_Ctrl_RightShoulder
+      position: {x: 0.0035074474, y: -0.0011504939, z: 0}
+      rotation: {x: 0.00010397871, y: 0.08683993, z: -0.58742285, w: 0.8046075}
+      scale: {x: 1, y: 1, z: 1}
+    - name: QuickRigCharacter3_Ctrl_RightForeArm
+      parentName: QuickRigCharacter3_Ctrl_RightArm
+      position: {x: 0.007809314, y: 0, z: -2.7755575e-19}
+      rotation: {x: -0.0014718771, y: 0.8802397, z: -0.0015050838, w: -0.47452456}
+      scale: {x: 1, y: 1, z: 1}
+    - name: QuickRigCharacter3_Ctrl_RightHand
+      parentName: QuickRigCharacter3_Ctrl_RightForeArm
+      position: {x: 0.010183057, y: 0, z: 0}
+      rotation: {x: -0.00015877542, y: 0.00014605075, z: -0.0000017829585, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: QuickRigCharacter3_Ctrl_Neck
+      parentName: QuickRigCharacter3_Ctrl_Spine2
+      position: {x: -0, y: 0.0038898215, z: -0.00014112558}
+      rotation: {x: -0.24524307, y: -0.0006005691, z: -0.00013800991, w: 0.96946144}
+      scale: {x: 1, y: 1, z: 1}
+    - name: QuickRigCharacter3_Ctrl_Head
+      parentName: QuickRigCharacter3_Ctrl_Neck
+      position: {x: -0.000012191759, y: 0.004727417, z: 0.0010883744}
+      rotation: {x: -0.03199232, y: -0.003485618, z: -0.00031029218, w: 0.999482}
+      scale: {x: 1, y: 1, z: 1}
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 1
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {fileID: 9000000, guid: 624fd780e2b909e41becc7507b4b43db, type: 3}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 3
+  humanoidOversampling: 1
+  avatarSetup: 2
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

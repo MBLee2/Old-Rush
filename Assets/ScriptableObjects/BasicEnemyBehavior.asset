@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2b6a6b7e0b8b0499a96cf119c1a179d1, type: 3}
+  m_Name: BasicEnemyBehavior
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyBehaviorsScriptable
+  enemyPrefab: {fileID: 1434355052774986721, guid: 8abf9bb17abdd4f1d82620b56a94588c, type: 3}
+  defaultPoolSize: 2
+  maxEnemies: 2
+  sightRadius: 22
+  sightWidth: 45
+  sightOffset: {x: 0, y: 0.88, z: 0.31}
+  patrolSpeed: 3.5
+  patrolTurn: 120
+  chaseSpeed: 8
+  chaseTurn: 360
+  catchTime: 0.3
+  catchRadius: 2.5
+  escortSpeed: 12
+  escortTurn: 280
